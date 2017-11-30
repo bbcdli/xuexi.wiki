@@ -7,3 +7,5 @@ http://www.cvlibs.net/datasets/kitti/eval_odometry.php
 
 lunwen
 http://ai2-s2-pdfs.s3.amazonaws.com/ac72/15af97ed57f073dd3bb03188ac313e62e5fb.pdf
+
+https://sagivtech.com/2016/11/10/post-2/ localization hong lv deng
