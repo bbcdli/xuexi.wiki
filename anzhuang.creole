@@ -2,7 +2,7 @@ caffe
 search caffe framework in google
 http://caffe.berkeleyvision.org/ search "install instructions"-"Ubuntu Installation for <17.04"
 copy the lines and run them on root path of console
-sudo apt-get install libprotobuf-dev libleveldb-dev libsnappy-dev libopencv-dev libhdf5-serial-dev protobuf-compiler
+{{{sudo apt-get install libprotobuf-dev libleveldb-dev libsnappy-dev libopencv-dev libhdf5-serial-dev protobuf-compiler}}}
 sudo apt-get install --no-install-recommends libboost-all-dev
 CUDA is only for GPU
 BLAS: sudo apt-get install libatlas-base-dev
