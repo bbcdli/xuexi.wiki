@@ -6,6 +6,7 @@ https://github.com/llSourcell/Self-Driving-Car-Demo/blob/master/plotting.py
 http://www.cvlibs.net/datasets/kitti/eval_odometry.php
 
 https://github.com/jinfagang/keras_frcnn   #further
+http://m.blog.csdn.net/aliceyangxi1987/article/details/70789242 #5 fen zhong
 
 lunwen
 http://ai2-s2-pdfs.s3.amazonaws.com/ac72/15af97ed57f073dd3bb03188ac313e62e5fb.pdf
