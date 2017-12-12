@@ -14,6 +14,7 @@ Now, for ubuntu from 14.04
 click on "Continue with compilation." on the webpage
 to install for python, first get the git link to caffe by going to https://github.com/BVLC/caffe and copy "Clone or download", copy the URL
 going to console
+
 {{{hy:~$mkdir .local/install
 hy:~$cd .local/install
 hy:~/.local/install$git clone https://github.com/BVLC/caffe.git}}}
@@ -44,6 +45,7 @@ quit with ctrl+x,enter
 {{{hy:~/.local/install/caffe$ls /home/hy/.local/lib/python2.7}}}  #check
 site-packages   #should be there
 {{{hy:~/.local/install/caffe$find /home/hy/.local/lib/python2.7/site-packages -name numpy}}}  #check numpy is there
+
 {{{hy:~/.local/install/caffe$nano Makefile.config}}}
 inside editor
 {{{PYTHON_INCLUDE := /usr/include/python2.7 \}}}
@@ -62,20 +64,24 @@ the answer can be found by googling the error
 inside editor
 {{{INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include /usr/include/hdf5/serial/}}}
 quit with ctrl+x,enter
+
 {{{hy:~/.local/install/caffe$find /usr/lib -name hdf5}}}
 {{{/usr/lib/x86_64-linux-gnu/hdf5}}}   #copy this line
+
 {{{hy:~/.local/install/caffe$nano Makefine.config}}}
 inside editor
 {{{LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib /usr/lib/x86_64-linux-gnu/hdf5/serial/}}}
 ctrl+x,enter
 
 {{{hy:~/.local/install/caffe$make clean}}}   #whenever make change to Makefile you should use this
+
 {{{hy:~/.local/install/caffe$make all}}}
+
 {{{hy:~/.local/install/caffe$make runtest}}}    #runtest will also build and run the test
 
 Now double check if caffe works
-{{{hy:~/.local/install/caffe$make pycaffe}}}
-finished building pychaffe
+{{{hy:~/.local/install/caffe$make pycaffe}}}   #finished building pychaffe
+
 {{{hy:~/.local/install/caffe$make pytest}}}   #there will be error, pydot should be installed
 if pydot was installed under other dir, it must be uninstalled now
 {{{sudo apt-get uninstall pydot}}}
@@ -95,7 +101,9 @@ check by importing
 {{{hy:~/.local/install/caffe$python}}}
 {{{>>>import pydot}}}
 {{{>>>exit()}}}
-{{{hy:~/.local/install/caffe$make pytest}}}
+
+{{{hy:~/.local/install/caffe$make pytest}}}  #do it now after adding dot,graphviz
+
 now check caffe
 {{{hy:~/.local/install/caffe$python}}}
 {{{>>>import caffe}}}
@@ -106,18 +114,19 @@ now check caffe
 {{{hy:~/.local/install/caffe/python$python}}}
 {{{>>>import caffe}}}
 {{{>>>exit()}}}
+
 now we want to be able to import caffe from python from other dir
 {{{hy:~$python}}}
 {{{>>>import caffe   #here will be error, no module named caffe}}}
 {{{>>>exit()}}}
-{{{hy:~$echo $PYTHONPATH}}} 
-             #it displays nothing, means not set correctly
-one way you can set PYTHONPATH
+{{{hy:~$echo $PYTHONPATH}}}          #it displays nothing, means not set correctly
+
+1.one way you can set PYTHONPATH
 {{{hy:~$PYTHONPATH=/home/hy/.local/install/caffe/python}}}
 {{{hy:~$python}}}
 {{{>>>import caffe}}}    #it works now
 
-another way you can add the dir to system environment
+2.another way you can add the dir to system environment
 ({{{hy:~$export PYTHONPATH=      }}}         #to remove setting if you want to use second way)
 {{{hy:~$python}}}
 {{{>>>import sys}}}
