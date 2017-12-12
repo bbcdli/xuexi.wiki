@@ -9,7 +9,9 @@ https://github.com/jinfagang/keras_frcnn   #further
 
 http://m.blog.csdn.net/aliceyangxi1987/article/details/70789242 #5 fen zhong
 
-EaY5QiZwSP4 simulate a self-driving car
+car simu
+* EaY5QiZwSP4 simulate a self-driving car
+* https://github.com/xslittlegrass/CarND-Behavioral-Cloning
 
 lunwen
 http://ai2-s2-pdfs.s3.amazonaws.com/ac72/15af97ed57f073dd3bb03188ac313e62e5fb.pdf
