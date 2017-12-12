@@ -76,16 +76,21 @@ ctrl+x,enter
 Now double check if caffe works
 {{{hy:~/.local/install/caffe$make pycaffe}}}
 finished building pychaffe
-hy:~/.local/install/caffe$make pytest   #there will be error, pydot should be installed
+{{{hy:~/.local/install/caffe$make pytest}}}   #there will be error, pydot should be installed
 if pydot was installed under other dir, it must be uninstalled now
-sudo apt-get uninstall pydot
-{{{hy:~/.local/install/caffe$cd python
-hy:~/.local/install/caffe/python$nano requirements.txt   #to see files
-hy:~/.local/install/caffe/python$cd ..
-hy:~/.local/install/caffe$pip install pydot
-hy:~/.local/install/caffe$make pytest   #error, not found dot
-hy:~/.local/install/caffe$sudo apt-get install dot
-hy:~/.local/install/caffe$sudo apt-get install graphviz}}}
+{{{sudo apt-get uninstall pydot}}}
+{{{hy:~/.local/install/caffe$cd python}}}
+{{{hy:~/.local/install/caffe/python$nano requirements.txt}}}   #to see files
+{{{hy:~/.local/install/caffe/python$cd ..}}}
+
+{{{hy:~/.local/install/caffe$pip install pydot}}}
+
+{{{hy:~/.local/install/caffe$make pytest}}}   #error, not found dot
+
+{{{hy:~/.local/install/caffe$sudo apt-get install dot}}}
+
+{{{hy:~/.local/install/caffe$sudo apt-get install graphviz}}}
+
 check by importing
 {{{hy:~/.local/install/caffe$python}}}
 {{{>>>import pydot}}}
@@ -95,6 +100,7 @@ now check caffe
 {{{hy:~/.local/install/caffe$python}}}
 {{{>>>import caffe}}}
 {{{>>>exit()}}}
+
 {{{hy:~/.local/install/caffe$cd python}}}
 {{{hy:~/.local/install/caffe/python$ls}}}    #its output should contain caffe 
 {{{hy:~/.local/install/caffe/python$python}}}
