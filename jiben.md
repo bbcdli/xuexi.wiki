@@ -1,0 +1,1 @@
+清楚掌握open、close、read、write、fopen、fgets、fclose、fwrite、fprintf等函数；知道open和fopen的区别；对于strcpy、strstr、strcmp、strncmp、strcasecmp、strcat、memset、memcpy
