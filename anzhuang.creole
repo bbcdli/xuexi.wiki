@@ -9,7 +9,7 @@ And then create the symlinks again.
 sudo ln -nsf /bin/ntfsfix /sbin/fsck.ntfs
 sudo ln -nsf /bin/ntfsfix /sbin/fsck.ntfs-3g
 
-#####################################################
+
 1#remove old
 sudo apt-get remove docker docker-engine docker.io
 2#
