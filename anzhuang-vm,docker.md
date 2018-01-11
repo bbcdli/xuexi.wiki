@@ -1,4 +1,52 @@
-## # docker: zhuang zai VM-ubuntu 16.04 
+## I. zhuang VM
+Set up VM
+
+#1 Proxy config
+
+Browser – manual proxy config
+
+HTTP proxy: 101.15.60.1, Port:9400 use this proxy for all protocols
+
+Localhost, 127.0.0.1
+
+#2 add proxy config to .bashrc file,  gedit .bashrc (look up again where exactly)
+
+#Export proxy configuration for SIEMENS proxy
+
+export http_proxy=http://101.15.60.1:9400
+
+export https_proxy=https://101.15.60.1:9400
+
+#3 add lines to apt.conf to enable installing from internet: sudo gedit /etc/apt/apt.conf
+
+Acquire::http::Proxy "http://101.15.60.1:9400";
+
+Acquire::https::Proxy "https://101.15.60.1:9400";
+
+#4 apt-get update
+
+#5 in VM set bidirectional
+
+#6 install
+
+sudo apt-get install virtualbox-guest-dkms
+
+sudo apt-get install virtualbox-guest-utils
+
+#7 create shared folder in VM menu(gemeinsame ordner)
+
+Ordner ändern
+
+Ordner-Pfad: D:\local_proj_share
+
+Ordner-Name: LPS, check ‘auto einbinden’, ‘permenent erzeugen’
+
+The folder /media/sf_LPS is now created
+
+Inside VM cmd: sudo usermod –aG vboxsf <username>
+
+
+## # II.docker: zhuang zai VM-ubuntu 16.04 
 1#remove old
 sudo apt-get remove docker docker-engine docker.io
 2#
@@ -12,10 +60,7 @@ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 udo apt-key fingerprint 0EBFCD88
 
 6#set up stable repo
-sudo add-apt-repository \
-   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
-   $(lsb_release -cs) \
-   stable"
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
 
 7#update
 sudo apt-get update
