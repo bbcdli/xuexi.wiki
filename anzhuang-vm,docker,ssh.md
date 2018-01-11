@@ -46,6 +46,46 @@ The folder /media/sf_LPS is now created
 Inside VM cmd: sudo usermod –aG vboxsf <username>
 
 
+Guest Additions
+
+1.     Power on virtual machine
+
+2.     Click "Devices" on the VirtualBox menu at the top of the screen
+
+3.     Click "Install Guest Additions CD Image..."
+
+4.     Follow the on-screen prompts as needed, enter your password, etc.
+
+5.     Restart the virtual machine
+
+Enable features
+
+1.     Machine -> Settings -> General -> Advanced -> enable Shared Clipboard and/or Drag'n'Drop.
+
+2.     Make sure View -> Auto-resize Guest Display is checked.
+
+Show menu: right ^ + C, hide menu
+Guest Additions
+
+1.     Power on virtual machine
+
+2.     Click "Devices" on the VirtualBox menu at the top of the screen
+
+3.     Click "Install Guest Additions CD Image..."
+
+4.     Follow the on-screen prompts as needed, enter your password, etc.
+
+5.     Restart the virtual machine
+
+Enable features
+
+1.     Machine -> Settings -> General -> Advanced -> enable Shared Clipboard and/or Drag'n'Drop.
+
+2.     Make sure View -> Auto-resize Guest Display is checked.
+
+Show menu: right ^ + C, hide menu
+
+
 ## # II.docker: zhuang zai VM-ubuntu 16.04 
 1#remove old
 sudo apt-get remove docker docker-engine docker.io
@@ -116,3 +156,26 @@ systemctl show --property=Environment docker
 #example for building app to be used on docker https://docs.docker.com/get-started/part2/#build-the-app
 
 $ sudo docker build –t friendlyname ./      #final arg is current path
+
+#III. ssh
+Erstellen der ssh-configuration unter <home>\.ssh\config
+
+#copy Keys
+
+#copy id_rsa_ccbox_deploy to <home>\.ssh\config\keys
+
+#you shi xu yao zhuang 'connect'
+
+sudo apt install connect-proxy
+
+Zugriff auf tunnellister testen
+
+ssh tunnellister@y_tunnel(gai le)
+
+Zugriff auf Teststand testen
+
+ssh testmxa-130(ke neng qita)
+
+Zugriff auf Anlage testen
+
+ssh testbox-203(ke neng qita)
