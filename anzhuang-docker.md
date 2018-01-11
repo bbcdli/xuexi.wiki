@@ -1,7 +1,41 @@
-docker: zhuang zai VM-ubuntu 16.04 
+## # docker: zhuang zai VM-ubuntu 16.04 
+1#remove old
+sudo apt-get remove docker docker-engine docker.io
+2#
+sudo apt-get update
+3#allow apt to use repo
+sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
+4#add key
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+5#verify it is '0EBFCD88'
+udo apt-key fingerprint 0EBFCD88
+
+6#set up stable repo
+sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"
+
+7#update
+sudo apt-get update
+
+8I.#install
+sudo apt-get install docker-ce
+
+8II.#on production system, specific version should be installed, now always the newest. use following command to check version
+apt-cache madison docker-ce
+
+   #then install
+   sudo apt-get install docker-ce=<VERSION>
+
+
+9#verify
+sudo docker run hello-world (if now proxy used it should work now, otherwise, see below to add proxy env)
+
 
 #zhi hou, yao yong command systemctl he service fen bie qidong docker
- 
+## #jianli app 
 In VM, refer to following page
 
 https://docs.docker.com/engine/admin/systemd/#start-the-docker-daemon
