@@ -10,47 +10,7 @@ sudo ln -nsf /bin/ntfsfix /sbin/fsck.ntfs
 sudo ln -nsf /bin/ntfsfix /sbin/fsck.ntfs-3g
 
 
-1#remove old
-sudo apt-get remove docker docker-engine docker.io
-2#
-sudo apt-get update
-3#allow apt to use repo
-sudo apt-get install \
-    apt-transport-https \
-    ca-certificates \
-    curl \
-    software-properties-common
-4#add key
-curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-
-5#verify it is '0EBFCD88'
-udo apt-key fingerprint 0EBFCD88
-
-6#set up stable repo
-sudo add-apt-repository \
-   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
-   $(lsb_release -cs) \
-   stable"
-
-7#update
-sudo apt-get update
-
-8I.#install
-sudo apt-get install docker-ce
-
-8II.#on production system, specific version should be installed, now always the newest. use following command to check version
-apt-cache madison docker-ce
-
-   #then install
-   sudo apt-get install docker-ce=<VERSION>
-
-
-9#verify
-sudo docker run hello-world
-
-
-
-caffe
+zhuang caffe project
 search caffe framework in google
 http://caffe.berkeleyvision.org/ search "install instructions"-"Ubuntu Installation for <17.04"
 copy the lines and run them on root path of console
