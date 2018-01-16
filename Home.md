@@ -20,3 +20,4 @@ https://sagivtech.com/2016/11/10/post-2/ localization hong lv deng
 
 
 www.verycd.com  pdf scanned books
+http://gen.lib.rus.ec/   books for scholar
