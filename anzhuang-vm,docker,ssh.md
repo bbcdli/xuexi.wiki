@@ -25,7 +25,7 @@ Acquire::https::Proxy "https://101.15.60.1:9400";
 
 #4 apt-get update
 
-#5 in VM set bidirectional
+#5 in VM set bidirectional    (ke yi kai zhe VM)
 
 #6 install
 
@@ -39,13 +39,13 @@ Ordner ändern
 
 Ordner-Pfad: D:\local_proj_share
 
-Ordner-Name: LPS, check ‘auto einbinden’, ‘permenent erzeugen’
+Ordner-Name: ABC, check ‘auto connect’, ‘permenent erzeugen’
 
-The folder /media/sf_LPS is now created
+The folder /media/sf_ABC is now created   # 'sf_' will be added automatically as prefix
 
-Inside VM cmd: sudo usermod –aG vboxsf <username>
+Inside VM cmd: sudo usermod –aG vboxsf <username>  # !! username shi login name
 
-
+# following is anther way, but not used very often now
 Guest Additions
 
 1.     Power on virtual machine
@@ -76,12 +76,7 @@ Guest Additions
 4.     Follow the on-screen prompts as needed, enter your password, etc.
 
 5.     Restart the virtual machine
-
-Enable features
-
-1.     Machine -> Settings -> General -> Advanced -> enable Shared Clipboard and/or Drag'n'Drop.
-
-2.     Make sure View -> Auto-resize Guest Display is checked.
+#
 
 Show menu: right ^ + C, hide menu
 
