@@ -164,9 +164,9 @@ systemctl show --property=Environment docker
 $ sudo docker build –t friendlyname ./      #final arg is current path
 $ sudo docker run -p 4000:80 friendlyname   
 
-111111
+2222
 basic docker commands
-111111
+2222
 #save and copy the saved file. (example is the name of an image in 'docker images' list result)
 docker save -o example > ../example.**tar**
 #now in another computer, in which docker is installed you can load the copy of the image file
@@ -183,6 +183,8 @@ $ docker run -i -t -e ROOT_PASSWORD=root img_name    #use -e to specify environm
 $ docker run image_name:tag_name   #simple run
 
 $ sudo docker run -p 4000:80 example   #depends on what app is inside the docker image, here -p 4000:80 are the correct input arguments for the app
+
+$ sudo docker -f fd484f19954f   #remove a docker image by specifying the ID, this works better than 'rmi repository_name'
 
 #III. ssh
 Erstellen der ssh-configuration unter <home>\.ssh\config
