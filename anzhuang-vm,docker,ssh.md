@@ -113,6 +113,16 @@ apt-cache madison docker-ce
 9#verify
 sudo docker run hello-world (if now proxy used it should work now, otherwise, see below to add proxy env)
 
+1111111111111111111111111111
+shell
+sudo apt-get update
+sudo apt-get install -y apt-transport-https ca-certificates curl software-properties-common
+add key curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+sudo apt-get update
+sudo apt-get install docker-ce
+sudo docker run hello-world
+1111111111111111111111111111
 
 #zhi hou, yao yong command systemctl he service fen bie qidong docker
 ## #jianli app 
