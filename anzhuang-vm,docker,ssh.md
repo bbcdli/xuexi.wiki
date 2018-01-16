@@ -152,11 +152,11 @@ systemctl show --property=Environment docker
 
 $ sudo docker build –t friendlyname ./      #final arg is current path
 
-#save and copy the saved file. 
-docker save -o <save image to path> <image name>
+#save and copy the saved file. (example is the name of an image in 'docker images' list result)
+docker save -o example > ../example.**tar**
 #now in another computer, in which docker is installed you can load the copy of the image file
 #after loading check with docker images, the file should be listed in the list now.
-docker load -i <path to image tar file>
+docker load -i example.**tar**
 
 
 #III. ssh
