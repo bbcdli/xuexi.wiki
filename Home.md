@@ -19,3 +19,4 @@ http://ai2-s2-pdfs.s3.amazonaws.com/ac72/15af97ed57f073dd3bb03188ac313e62e5fb.pd
 https://sagivtech.com/2016/11/10/post-2/ localization hong lv deng
 
 
+www.verycd.com  pdf scanned books
