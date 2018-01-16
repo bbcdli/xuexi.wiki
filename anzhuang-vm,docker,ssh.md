@@ -124,6 +124,7 @@ sudo apt-get install -y docker-ce
 sudo docker run hello-world
 1111111111111111111111111111
 
+
 #zhi hou, yao yong command systemctl he service fen bie qidong docker
 ## #jianli app 
 In VM, refer to following page
@@ -161,13 +162,27 @@ systemctl show --property=Environment docker
 #example for building app to be used on docker https://docs.docker.com/get-started/part2/#build-the-app
 
 $ sudo docker build –t friendlyname ./      #final arg is current path
+$ sudo docker run -p 4000:80 friendlyname   
 
+111111
+basic docker commands
+111111
 #save and copy the saved file. (example is the name of an image in 'docker images' list result)
 docker save -o example > ../example.**tar**
 #now in another computer, in which docker is installed you can load the copy of the image file
 #after loading check with docker images, the file should be listed in the list now.
 docker load -i example.**tar**
 
+#run. use /bin/bash at the end to specify using shell to run. #can be run anywhere, as the image is loaded to docker
+'docker run -i -t ubuntu:12.04 /bin/bash' or use 'docker run -i -t 8dbd9e392a96 /bin/bash'
+
+$ docker ps   #lists containers, if want to create image from container, then use docker commit container_mingzi
+$ docker images   #lists images
+
+$ docker run -i -t -e ROOT_PASSWORD=root img_name    #use -e to specify environment
+$ docker run image_name:tag_name   #simple run
+
+$ sudo docker run -p 4000:80 example   #depends on what app is inside the docker image, here -p 4000:80 are the correct input arguments for the app
 
 #III. ssh
 Erstellen der ssh-configuration unter <home>\.ssh\config
