@@ -43,7 +43,7 @@ Ordner-Name: ABC, check ‘auto connect’, ‘permenent erzeugen’
 
 The folder /media/sf_ABC is now created   # 'sf_' will be added automatically as prefix
 
-Inside VM cmd: sudo usermod –aG vboxsf <username>  # !! username shi login name
+Inside VM cmd: sudo usermod –aG vboxsf your_username  # !! username shi login name
 
 # following is anther way, but not used very often now
 Guest Additions
