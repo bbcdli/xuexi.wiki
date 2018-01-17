@@ -186,6 +186,23 @@ $ sudo docker run -p 4000:80 example   #depends on what app is inside the docker
 
 $ sudo docker -f fd484f19954f   #remove a docker image by specifying the ID, this works better than 'rmi repository_name'
 
+
+#clean up images, containers that are dangling ( all not associated images)
+$ docker system prune
+
+$ docker system prune –a     #also remove any stopped containers
+
+$ docker images –a   #list all images
+
+$ sudo docker rmi $(sudo docker images -a -q)   #remove all non associated images with twice sudo command
+
+$ docker rmi <image-ID> <image-tag>  #sometimes does not work
+
+$ docker rmi <REPOSITORY>    #remove the name if it has the same tag and ID with others
+
+
+
+
 #III. ssh
 Erstellen der ssh-configuration unter <home>\.ssh\config
 
