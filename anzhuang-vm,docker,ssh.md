@@ -145,7 +145,7 @@ Environment="HTTP_PROXY=http://proxy.example.com:443/"
 
 Environment="HTTPS_PROXY=https://proxy.example.com:443/"
 
-< important: if here you have already set up environment, you must not set env in Dockerfile. Actually setting in Dockerfile alone does not work as well.
+< important: also need to add setting in Dockerfile alone does not work as well. Do put the env setting lines just before the line for importing pip, not the very beginning of the Dockerfile>
 
 #after adding environment do reload, restart as follows
 sudo systemctl daemon-reload
