@@ -2,7 +2,7 @@ file system error, create symbolic link
 
 If you have already created the symlink from /usr/bin/
 
-sudo rm -f /sbin/fsck.ntfs
+sudo rm -f /sbin/fsck.ntfs11
 sudo rm -f /sbin/fsck.ntfs-3g
 
 And then create the symlinks again.
@@ -24,11 +24,13 @@ Now, for ubuntu from 14.04
 {{{sudo apt-get install libgflags-dev libgoogle-glog-dev liblmdb-dev}}}
 
 111111
+
 shell
 sudo apt-get upate
 sudo apt-get install -y libprotobuf-dev libleveldb-dev libsnappy-dev libopencv-dev libhdf5-serial-dev protobuf-compiler
 sudo apt-get install -y --no-install-recommends libboost-all-dev
 sudo apt-get install python
+
 111111
 
 click on "Continue with compilation." on the webpage
@@ -41,24 +43,22 @@ hy:~$cd .local/install
 
 hy:~/.local/install$git clone https://github.com/BVLC/caffe.git
 
-go to copy "for req in $(cat requirements.txt); do pip install $req; done"
+if not install pip, type sudo apt-get install python-pip
 
-{{{hy:~/.local/install$cd caffe}}}
-
-{{{hy:~/.local/install/caffe$find -name requirements.txt}}}
-.python/requirements.txt
-.examples/web_demo/requirements.txt
+copy "for req in $(cat requirements.txt); do pip install $req; done" 
 
 {{{hy:~/.local/install/caffe$cd python}}}
 
 {{{hy:~/.local/install/caffe/python$ for req in $(cat requirements.txt); do pip install $req; done}}}
+
+pip install --upgrade pip
 
 {{{hy:~/.local/install/caffe/python$cd ..}}}
 
 {{{hy:~/.local/install/caffe$python -m site}}}    #to find where python is
 USER_SITE: '/home/hy/.local/lib/python2.7/site-packages'
 
-copy the above line and go to caffe webpage for compilation
+copy the above line and go to caffe webpage for compilation, create a copy of config.example as follows
 {{{hy:~/.local/install/caffe$cp Makefile.config.example Makefile.config}}}
 
 {{{hy:~/.local/install/caffe$nano Makefile.config}}}
@@ -79,9 +79,9 @@ site-packages   #should be there
 {{{hy:~/.local/install/caffe$nano Makefile.config}}}
 inside editor
 {{{PYTHON_INCLUDE := /usr/include/python2.7 \}}}
-add inclue
+add the copied line 
        {{{/home/hy/.local/lib/python2.7/site-packages/numpy/core/include}}}
-remove the third line 
+and remove the original last line 
 quit with ctrl+x,enter
 
 {{{hy:~/.local/install/caffe$make all}}}   #or 'make all -j 8' to only use 8 processors
@@ -103,11 +103,15 @@ quit with ctrl+x,enter
 
 inside editor
 {{{LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib /usr/lib/x86_64-linux-gnu/hdf5/serial/}}}
-ctrl+x,enter
+ctrl+x,enter !!!!
 
 {{{hy:~/.local/install/caffe$make clean}}}   #whenever make change to Makefile you should use this
 
 {{{hy:~/.local/install/caffe$make all}}}
+
+if error 'no gflags' appears use:
+
+sudo apt-get install -y libgflags-dev libgtest-dev libc++-dev clang
 
 {{{hy:~/.local/install/caffe$make runtest}}}    #runtest will also build and run the test
 
