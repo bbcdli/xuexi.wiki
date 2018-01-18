@@ -198,3 +198,17 @@ now we want to be able to import caffe from python from other dir
 That's all.
 train a model: go to python path, cp Makefile.config.example Makefile.config, edit Makefile.config by changing python inclue, python+lib path (see above), run 'make all', 'make runtest', follow next link for building
 http://rodriguezandres.github.io/2016/04/28/caffe/
+
+if error 'Could not get lock /var/lib/dpkg/lock - open (11: Resource temporarily unavailable)
+' when installing any package appears
+first check PID and kill the other non relevant process
+
+ps aux | grep apt   #it displays process ownername, process ID, ...(second is PID)
+
+kill process ID      or    kill -9 process ID
+
+sometimes you may need do following
+
+sudo rm /var/lib/apt/lists/lock
+sudo rm /var/cache/apt/archives/lock
+sudo rm /var/lib/dpkg/lock
