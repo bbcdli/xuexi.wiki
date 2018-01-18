@@ -112,7 +112,7 @@ quit with ctrl+x,enter
 
 {{{hy:~/.local/install/caffe$nano Makefine.config}}}
 
-inside editor
+inside editor, appending '/serial/' to the copied line
 {{{LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib /usr/lib/x86_64-linux-gnu/hdf5/serial/}}}
 ctrl+x,enter !!!!
 
@@ -130,21 +130,13 @@ if pydot was installed under other dir, it must be uninstalled now
 
 {{{sudo apt-get uninstall pydot}}}
 
-{{{hy:~/.local/install/caffe$cd python}}}
-
-{{{hy:~/.local/install/caffe/python$nano requirements.txt}}}   #to see files
-
-{{{hy:~/.local/install/caffe/python$cd ..}}}
-
 {{{hy:~/.local/install/caffe$pip install pydot}}}
-
-{{{hy:~/.local/install/caffe$make pytest}}}   #error, not found dot
 
 {{{hy:~/.local/install/caffe$sudo apt-get install dot}}}
 
 {{{hy:~/.local/install/caffe$sudo apt-get install graphviz}}}
 
-check by importing
+#check by importing
 {{{hy:~/.local/install/caffe$python}}}
 
 {{{>>>import pydot}}}
