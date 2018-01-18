@@ -205,10 +205,11 @@ first check PID and kill the other non relevant process
 
 ps aux | grep apt   #it displays process ownername, process ID, ...(second is PID)
 
-kill process ID      or    kill -9 process ID
+kill process ID      or    kill -9 process ID   #it seems owned by root cannot be killed
 
 sometimes you may need do following
 
 sudo rm /var/lib/apt/lists/lock
 sudo rm /var/cache/apt/archives/lock
 sudo rm /var/lib/dpkg/lock
+sudo dpkg --configure -a   #finally must run this
