@@ -31,9 +31,16 @@ Now, for ubuntu from 14.04 ! DO not forget following installations
 
 shell
 sudo apt-get upate
-sudo apt-get install -y libprotobuf-dev libleveldb-dev libsnappy-dev libopencv-dev libhdf5-serial-dev protobuf-compiler
-sudo apt-get install -y --no-install-recommends libboost-all-dev
+
+sudo apt-get install libprotobuf-dev libleveldb-dev libsnappy-dev libopencv-dev libhdf5-serial-dev protobuf-compiler
+
+sudo apt-get install --no-install-recommends libboost-all-dev
+
 sudo apt-get install python
+
+sudo apt-get install libatlas-base-dev
+
+sudo apt-get install libgflags-dev libgoogle-glog-dev liblmdb-dev
 
 111111
 
@@ -81,9 +88,9 @@ site-packages   #should be there
 {{{hy:~/.local/install/caffe$find /home/hy/.local/lib/python2.7/site-packages -name numpy}}}  #check numpy is there
 
 {{{hy:~/.local/install/caffe$nano Makefile.config}}}
-inside editor
+inside editor, now only two lines for python_include
 {{{PYTHON_INCLUDE := /usr/include/python2.7 \}}}
-add the copied line 
+update the line with the copied line 
        {{{/home/hy/.local/lib/python2.7/site-packages/numpy/core/include}}}
 and remove the original last line 
 quit with ctrl+x,enter
