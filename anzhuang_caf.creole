@@ -17,10 +17,14 @@ copy the lines and run them on root path of console
 {{{sudo apt-get install libprotobuf-dev libleveldb-dev libsnappy-dev libopencv-dev libhdf5-serial-dev protobuf-compiler}}}
 {{{sudo apt-get install --no-install-recommends libboost-all-dev}}}
 CUDA is only for GPU
+
 BLAS: {{{sudo apt-get install libatlas-base-dev}}}
+
 if python still not installed, then install now
 {{{sudo apt-get install python}}}
-Now, for ubuntu from 14.04
+
+Now, for ubuntu from 14.04 ! DO not forget following installations
+
 {{{sudo apt-get install libgflags-dev libgoogle-glog-dev liblmdb-dev}}}
 
 111111
@@ -108,13 +112,6 @@ ctrl+x,enter !!!!
 {{{hy:~/.local/install/caffe$make clean}}}   #whenever make change to Makefile you should use this
 
 {{{hy:~/.local/install/caffe$make all}}}
-
-if error 'no gflags' appears use:
-
-sudo apt-get install -y libgflags-dev libgtest-dev libc++-dev clang
-
-if error 'python setup.py egg_info'
-sudo apt-get install libmysqlclient-dev
 
 {{{hy:~/.local/install/caffe$make runtest}}}    #runtest will also build and run the test
 
