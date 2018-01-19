@@ -143,7 +143,7 @@ if pydot was installed under other dir, it must be uninstalled now
 
 {{{>>>exit()}}}
 
-{{{hy:~/.local/install/caffe$make pytest}}}  #do it now after adding dot,graphviz
+{{{hy:~/.local/install/caffe$make pytest}}}  #do it now after adding dot,graphviz (dot is not installed, the message said it is referred by another source)
 
 now check caffe
 {{{hy:~/.local/install/caffe$python}}}
@@ -156,7 +156,7 @@ now check caffe
 
 {{{hy:~/.local/install/caffe/python$ls}}}    #its output should contain caffe 
 
-{{{hy:~/.local/install/caffe/python$python}}}
+hy:~/.local/install/caffe/python$python   #!!: caffe/python/ type python
 
 {{{>>>import caffe}}}
 
@@ -172,7 +172,8 @@ now we want to be able to import caffe from python from other dir
 {{{hy:~$echo $PYTHONPATH}}}          #it displays nothing, means not set correctly
 
 1.one way you can set PYTHONPATH
-{{{hy:~$PYTHONPATH=/home/hy/.local/install/caffe/python}}}
+
+hy:~$PYTHONPATH=/home/hy/.local/install/caffe/python
 
 {{{hy:~$python}}}
 
