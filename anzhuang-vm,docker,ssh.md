@@ -9,15 +9,17 @@ HTTP proxy: 101.15.60.1, Port:9400 use this proxy for all protocols
 
 Localhost, 127.0.0.1
 
-#2 add proxy config to .bashrc file,  gedit .bashrc (look up again where exactly)
+#Follsowing item 2 is not used in the installation u3
+#2 in root directory 'cd ~'  add proxy config to .bashrc file,  gedit .bashrc (look up again where exactly)
 
 #Export proxy configuration for SIEMENS proxy
 
 export http_proxy=http://101.15.60.1:9400
 
 export https_proxy=https://101.15.60.1:9400
+############
 
-#3 add lines to apt.conf to enable installing from internet: sudo gedit /etc/apt/apt.conf
+#3 creating a apt.conf file and add lines to it to enable installing from internet: sudo gedit /etc/apt/apt.conf
 
 Acquire::http::Proxy "http://101.15.60.1:9400";
 
@@ -43,7 +45,7 @@ Ordner-Name: ABC, check ‘auto connect’, ‘permenent erzeugen’
 
 The folder /media/sf_ABC is now created   # 'sf_' will be added automatically as prefix
 
-Inside VM cmd: sudo usermod –aG vboxsf your_username  # !! username shi login name
+Inside VM cmd: sudo usermod –aG vboxsf your_VM_username  # !! Finally restart!!
 
 # following is anther way, but not used very often now
 Guest Additions
@@ -199,6 +201,13 @@ $ sudo docker rmi $(sudo docker images -a -q)   #remove all non associated image
 $ docker rmi <image-ID> <image-tag>  #sometimes does not work
 
 $ docker rmi <REPOSITORY>    #remove the name if it has the same tag and ID with others
+
+
+#Installation in docker
+apt-get install python-dev python-pip python-opencv
+apt-get install keras
+
+pip install Pillow
 
 
 
