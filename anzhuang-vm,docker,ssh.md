@@ -178,7 +178,12 @@ docker load -i example.**tar**
 #run. use /bin/bash at the end to specify using shell to run. #can be run anywhere, as the image is loaded to docker
 'docker run -i -t ubuntu:12.04 /bin/bash' or use 'docker run -i -t 8dbd9e392a96 /bin/bash'
 
-$ docker ps   #lists containers, if want to create image from container, then use docker commit container_mingzi
+$ docker ps   #lists containers, 
+$ docker start <containerID>
+$ docker attach <containerID>
+edit container, exit
+if want to create image from container, then use docker commit container_mingzi
+$ docker commit -a <auther> -m <remark> <containerID> <imageRepoName>
 $ docker images   #lists images
 
 $ docker run -i -t -e ROOT_PASSWORD=root img_name    #use -e to specify environment
@@ -202,12 +207,13 @@ $ docker rmi <image-ID> <image-tag>  #sometimes does not work
 
 $ docker rmi <REPOSITORY>    #remove the name if it has the same tag and ID with others
 
-
+#3333
 #Installation in docker
 apt-get install python-dev python-pip python-opencv
 apt-get install keras
 
 pip install Pillow
+pip install gedit
 
 
 
