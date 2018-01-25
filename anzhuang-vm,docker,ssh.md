@@ -207,7 +207,7 @@ $ docker rmi <image-ID> <image-tag>  #sometimes does not work
 
 $ docker rmi <REPOSITORY>    #remove the name if it has the same tag and ID with others
 
-#3333
+#3333  https://www.civisanalytics.com/blog/using-docker-to-run-python/
 #Installation in docker
 apt-get install python-dev python-pip python-opencv
 apt-get install keras
