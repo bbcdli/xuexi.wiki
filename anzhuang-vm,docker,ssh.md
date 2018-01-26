@@ -215,6 +215,21 @@ apt-get install keras
 pip install Pillow
 pip install gedit
 
+#4444 https://www.techrepublic.com/article/how-to-share-data-between-a-docker-container-and-host/
+sudo docker run -it -d -P --name new_container_name -v /home/hy/data:/home<or_a_custom_path_created_before_and_commited> <ubuntuImageID> /bin/bash
+
+in another terminal
+
+sudo docker ps -a   #find the corresponding containerID
+
+sudo docker start <containerID>
+
+sudo docker attach <containerID> #press ENTER twice, then inside container, look for the /home
+
+
+
+
+
 
 
 
