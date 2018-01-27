@@ -247,6 +247,21 @@ Create an extra file requirement.txt, in which some packages can be listed for i
 
 
 #III. ssh
+*     ssh -X abc@197.0.0.1     #abc@197.0.1 shi ip of server or another computer
+enter password: 123, if success it will show from ip
+ 
+
+Transfer files from VM to server using scp: log into server, then open another terminal in VM and type command:
+*     $ scp -v -r /home/Documents/local_data/ abc@197.0.0.1:/home/adas_server/Li/Data/ 
+jieshi: option -v: move files, option -v -r: move folders
+
+Move folder From server to VM, also type command in VM:
+*     $ scp -v abc@197.0.0.1: /home/adas/Li/Data/some.jpg. /host_current_path
+*     exit     #type exit to quit a ssh session
+
+ssh - Y( or -X) y@ <ip>, pw:, sometimes it can only access to one assigned folder, so when transferring file make sure the destination is correct
+
+
 Erstellen der ssh-configuration unter <home>\.ssh\config
 
 #copy Keys
