@@ -1,12 +1,17 @@
 1. tensorflow
 *     $sudo apt-get install python-pip python-dev
-*     $sudo pip install tensorflow   #cpu, if gpu, then install tensorflow_gpu
+*     $sudo apt-get install python-sklearn
 *     $pip install opencv-python
+*     $sudo pip install tensorflow   #must check which is desired:cpu or if gpu, then install tensorflow_gpu
+*     $sudo -E pip install imutils
+*     $sudo -E pip install --upgrade scipy
+
+if 'sudo -E pip install tensorflow' is entered, the most latest version will be installed)
 
 1.1 how to upgrade tensorflow: 
 *     $sudo pip uninstall protobuf
 *     $sudo pip uninstall tensorflow
-*     $sudo pip install - -upgrade https: // .....
+*     $sudo pip install - -upgrade https: // .....look up address for desired version
 1.2  how to uninstall tf
 *     $sudo pip uninstall tensorflow
 
