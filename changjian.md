@@ -6,3 +6,14 @@ SHELL命令及编程《LINUX与UNIX Shell编程指南》我一直用它。内容
 
 #save from line to line by matching pattern
 sed -n '/train binary/,/set checkpoint/p' log_only_sil.log > log_only_sil_filenames.log    #(use , to escape /)
+
+
+
+when var.. is locked first check if using pip or apt-get install which is the right one, apt-get update, if not work, do following 
+*     $sudo rm /var/lib/apt/lists/lock
+*     $sudo rm /var/cache/apt/archives/lock
+*     $sudo rm /var/lib/dpkg/lock
+
+
+h5py is working after 
+*     $pip install -U tensorflow –- user
