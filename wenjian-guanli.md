@@ -1,0 +1,2 @@
+1.     save from line A containing str1 to line B containing str2 of a file to a new file
+*     sed - n '/train binary/,/set checkpoint/p' log_only_sil.log > log_only_sil_filenames.log     # (use , to escape /)
