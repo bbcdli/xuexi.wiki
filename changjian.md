@@ -12,8 +12,21 @@ sed -n '/train binary/,/set checkpoint/p' log_only_sil.log > log_only_sil_filena
 when var.. is locked first check if using pip or apt-get install which is the right one, apt-get update, if not work, do following 
 *     $sudo rm /var/lib/apt/lists/lock
 *     $sudo rm /var/cache/apt/archives/lock
+
+
+
+
+larger image size with the same net does not improve performance.Following strategies
+A.find similar patches for training 	
+
+B.crop seeds into parts, find similar parts, create patches of similar parts for training
+
+A problem with port 8888 occurs, changed it to 8877 for localhost in ubuntu proxy setup.
+
+
+
 *     $sudo rm /var/lib/dpkg/lock
 
 
-h5py is working after 
+h5py is working after following command
 *     $pip install -U tensorflow –- user
