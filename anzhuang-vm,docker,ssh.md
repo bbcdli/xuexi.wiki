@@ -146,31 +146,23 @@ inside this conf file
 #now in another computer, in which docker is installed you can load the copy of the image file
 
 #after loading check with docker images, the file should be listed in the list now.
-
 *     $ docker load -i example.**tar**
 
 #run. use /bin/bash at the end to specify using shell to run. #can be run anywhere, as the image is loaded to docker
 'docker run -i -t ubuntu:12.04 /bin/bash' or use 'docker run -i -t <ImageID8dbd9e392a96> /bin/bash'
 
 *     $ docker ps -a #lists all containers, 
-
 *     $ docker start <containerID>
-
 *     $ docker attach <containerID>
 edit container, exit
 
 if want to create image from container, then use docker commit container_mingzi
 
 *     $ docker commit -a <auther> -m <remark> <containerID> <imageRepoName>
-
 *     $ docker images   #lists images
-
 *     $ docker run -i -t -e ROOT_PASSWORD=root img_name    #use -e to specify environment
-
 *     $ docker run image_name:tag_name   #simple run
-
 *     $ sudo docker run -p 4000:80 example   #depends on what app is inside the docker image, here -p 4000:80 are the correct input arguments for the app
-
 *     $ sudo docker -f fd484f19954f   #remove a docker image by specifying the ID, this works better than 'rmi repository_name'
 
 
@@ -183,7 +175,7 @@ if want to create image from container, then use docker commit container_mingzi
 *     $ docker rmi <REPOSITORY>    #remove the name if it has the same tag and ID with others
 
 #3333  https://www.civisanalytics.com/blog/using-docker-to-run-python/
-#3 go to inside container and install most common dev env
+#3 go to inside container and install most common dev env, commit
 
 *      $ docker run -it <DockerImagename> /bin/bash       #/bin/bash is for enabling shell
 *      $root@<containerIDxxx>: apt-get update  #now this cmd can be run behind proxy
@@ -192,6 +184,8 @@ if want to create image from container, then use docker commit container_mingzi
 *      $root@<containerIDxxx>: apt-get install python-opencv
 *      $root@<containerIDxxx>: pip install tensorflow
 *      $root@<containerIDxxx>: pip install Pillow
+*      $root@<containerIDxxx>: exit                   #exit container
+*      $ docker commit containerID ImageRepositoryName        #commit
 
 
 
@@ -199,13 +193,17 @@ if want to create image from container, then use docker commit container_mingzi
 
 *      $ sudo docker run -it -d -P --name new_container_name -v /home/hy/data:/home<or_a_custom_path_created_before_and_commited> <ubuntuImageID> /bin/bash
 
-<Note: if proxy is used, the options '-d -P' should not be added>
+<Note: if proxy is used, the options '-d -P' should not be added. See below>:
+*      Create /home/hy/aggr in container, create /home/hy/container-data in host
 
-in another terminal
+*      $ docker run -it -v /home/hy/container-data: /home/hy/aggr ubuntu_aggr /bin/bash  # this is used when proxy is required      #ubuntu_aggr is a previously committed ImageID, in the container associated with this image the dir "/home/hy/aggr" has been already created.
+output
+*      $root@<new_container_ID>
 
-*      $ sudo docker ps -a   #find the corresponding containerID
-*      $ sudo docker start <containerID>
-*      $ sudo docker attach <containerID> #press ENTER twice, then inside container, look for the /home
+in both cases, open another terminal and type
+*      $ sudo docker ps -a             # find the corresponding containerID
+*      $ sudo docker start <the_new_containerID>
+*      $ sudo docker attach <the_new_containerID>        #press ENTER twice, then inside container, look for the linked dir /home/...
 
 
 5555 you proxy shi anzhuang container 
