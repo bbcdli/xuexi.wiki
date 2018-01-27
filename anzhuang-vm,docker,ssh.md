@@ -227,6 +227,24 @@ inside the file
 
 3.     Now the most common dev environment can be installed even behind proxy
 
+666 another way to use docker build when the environment should be installed at connection time
+Create an extra file requirement.txt, in which some packages can be listed for installation at connection time
+# Install any needed packages specified in requirements.txt. But this way does not work for proxy. Example:
+
+
+# The Dockerfile example: Note Dockerfile has no .txt for the file name
+*     RUN pip install --trusted -host pypi.python.org -r
+
+*     # Make port 80 available to the world outside this container
+*     # EXPOSE 80
+*     # Define environment variable
+*     # ENV NAME World
+*     RUN apt-get update & & apt-get install -y pkg -config python-dev python-opencv libopencv-dev libhdf5-dev python-h5py
+
+*     # Run app.py when the container launches
+*     CMD["python", "train_ssh.py"]
+
+
 
 #III. ssh
 Erstellen der ssh-configuration unter <home>\.ssh\config
