@@ -32,3 +32,12 @@ A problem with port 8888 occurs, changed it to 8877 for localhost in ubuntu prox
 
 h5py is working after following command
 *     $pip install -U tensorflow –- user
+
+
+standard 14.04 soruces list sudo nano /etc/apt/sources.list
+deb http://archive.ubuntu.com/ubuntu/ trusty main restricted universe multiverse  
+deb http://archive.ubuntu.com/ubuntu/ trusty-updates main restricted universe multiverse
+deb http://archive.ubuntu.com/ubuntu/ trusty-backports main restricted universe multiverse
+deb http://security.ubuntu.com/ubuntu trusty-security main restricted universe multiverse  
+deb http://archive.canonical.com/ubuntu trusty partner    
+deb http://extras.ubuntu.com/ubuntu trusty main 
