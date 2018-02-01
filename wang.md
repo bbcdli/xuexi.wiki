@@ -71,6 +71,8 @@ sudo pip install sqlalchemy  #sqlalchemy_util requirement need to be installed
 
 sudo pip install requests
 
+sudo pip install sqlalchemy-utils
+
  
 
 run a flask app
