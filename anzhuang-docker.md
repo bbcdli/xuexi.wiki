@@ -1,4 +1,4 @@
-## # II.docker: zhuang zai VM-ubuntu 16.04 
+## # I.docker: zhuang zai VM-ubuntu 16.04 for no proxy or with proxy
 1.     sudo apt-get remove docker docker-engine docker.io    #remove old
 2.     $ sudo apt-get update
 3.     $ sudo apt-get install apt-transport-https ca-certificates curl software-properties-common  #allow apt to use repo
@@ -16,6 +16,7 @@ apt-cache madison docker-ce
 9.     $ sudo docker run hello-world (if now proxy used it should work now, otherwise, see below to add proxy env)  #verify
 
 1111111111111111111111111111
+
 shell
 
 sudo apt-get update
@@ -48,7 +49,8 @@ https://docs.docker.com/engine/admin/systemd/#start-the-docker-daemon
 #create a file and add environment into it
 *     $ sudo mkdir -p /etc/systemd/system/docker.service.d
 
-#if you are behind an HTTPS proxy server, create a file called /etc/systemd/system/docker.service.d/https-proxy.conf
+# II. only for behind an HTTPS proxy server
+# create a file called /etc/systemd/system/docker.service.d/https-proxy.conf
 inside this conf file
 *     [Service]
 *     Environment="HTTP_PROXY=http://proxy.example.com:443/"
@@ -71,6 +73,7 @@ inside this conf file
 *     $ sudo docker build –t friendlyname ./      #final arg is current path
 *     $ sudo docker run -p 4000:80 friendlyname   
 
+
 2222
 # basic docker commands
 
@@ -85,6 +88,7 @@ inside this conf file
 #run. use /bin/bash at the end to specify using shell to run. #can be run anywhere, as the image is loaded to docker
 'docker run -i -t ubuntu:12.04 /bin/bash' or use 'docker run -i -t <ImageID8dbd9e392a96> /bin/bash'
 
+# III. Container
 *     $ docker ps -a #lists all containers, 
 *     $ docker start <containerID>
 *     $ docker attach <containerID>
@@ -118,7 +122,7 @@ if want to create image from container, then use docker commit container_mingzi
 *      $root@<containerIDxxx>: apt-get install python-opencv
 *      $root@<containerIDxxx>: pip install tensorflow
 *      $root@<containerIDxxx>: pip install Pillow
-*      $root@<containerIDxxx>: exit                   #exit container
+*      $root@<containerIDxxx>: exit                           #exit container
 *      $ docker commit containerID ImageRepositoryName        #commit
 
 
@@ -166,7 +170,7 @@ Create an extra file requirement.txt, in which some packages can be listed for i
 # Install any needed packages specified in requirements.txt. But this way does not work for proxy. Example:
 
 
-# The Dockerfile example: Note Dockerfile has no .txt for the file name
+# The Dockerfile example for the case no proxy: Note Dockerfile has no .txt for the file name
 *     RUN pip install --trusted -host pypi.python.org -r
 
 *     # Make port 80 available to the world outside this container
