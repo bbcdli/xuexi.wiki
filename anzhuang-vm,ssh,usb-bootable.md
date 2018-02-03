@@ -118,8 +118,14 @@ http://www.makeuseof.com/tag/install-ubuntu-computer-using-usb-flash-drive/
 *     click ok, wait to complet, OK.
 
 
-better tools I am also using:
+better tools I am also using YUMI-2.0.2.0.exe:
 to make a multi-iso bootable usb
 - double click YUMI-2.0.2.0.exe 
-- follow instructions
+- follow instructions select 1.usb path 2.path containing the .iso in local computer
 after making a usb containing multi-iso boot list, you still can save other documents in a separate folder
+
+ru guo yi jing installed once, ke yi add or remove names from the menu
+- double click YUMI-2.0.2.0.exe
+- select 1.usb path 2.path containing the .iso in local computer 3. check the box for removing old name if there is any .iso of old system you do not need any more 4. check format if you want to clean all contents on usb
+- click next
+- wait the pop-up window to finish and the terminal message "All complete". OK
