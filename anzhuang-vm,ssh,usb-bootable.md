@@ -13,8 +13,8 @@ Localhost, 127.0.0.1
 2.     in root directory 'cd ~'  add proxy config to .bashrc file,  gedit .bashrc (look up again where exactly)
 inside .bashrc file
 *      #Export proxy configuration for proxy
-*      export http_proxy=http://101.15.60.1:9400
-*      export https_proxy=https://101.15.60.1:9400
+*      export http_proxy=http://101.15.60.1:9200
+*      export https_proxy=https://101.15.60.1:9200
 
 3.     creating a new file 'apt.conf' and add lines to it to enable installing from internet: 
 $ sudo gedit /etc/apt/apt.conf
@@ -112,10 +112,10 @@ ssh testbox-203(ke neng qita)
 
 http://www.makeuseof.com/tag/install-ubuntu-computer-using-usb-flash-drive/
 
-1- format a USB in FAT32 format
-2- double click the usb-flash-drive.exe
-3- select iso file and path of USB, set 0 for the optional field for persistence size
-4- click ok, wait to complet, OK.
+*     format a USB in FAT32 format
+*     double click the usb-flash-drive.exe
+*     select iso file and path of USB, set 0 for the optional field for persistence size
+*     click ok, wait to complet, OK.
 
 
 better tools I am also using:
