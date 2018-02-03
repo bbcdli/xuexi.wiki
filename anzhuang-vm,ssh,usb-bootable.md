@@ -1,4 +1,5 @@
-# I. zhuang VM
+
+#I.    zhuang VM
 Set up VM
 
 1.     Proxy config
@@ -67,7 +68,8 @@ Show menu: right ^ + C, hide menu
 
 
 
-#III. ssh
+
+#II.    ssh
 *     ssh -X abc@197.0.0.1     #abc@197.0.1 shi ip of server or another computer
 enter password: 123, if success it will show from ip
  
@@ -104,3 +106,20 @@ ssh testmxa-130(ke neng qita)
 Zugriff auf Anlage testen
 
 ssh testbox-203(ke neng qita)
+
+
+#III.    usb-bootable
+
+http://www.makeuseof.com/tag/install-ubuntu-computer-using-usb-flash-drive/
+
+1- format a USB in FAT32 format
+2- double click the usb-flash-drive.exe
+3- select iso file and path of USB, set 0 for the optional field for persistence size
+4- click ok, wait to complet, OK.
+
+
+better tools I am also using:
+to make a multi-iso bootable usb
+- double click YUMI-2.0.2.0.exe 
+- follow instructions
+after making a usb containing multi-iso boot list, you still can save other documents in a separate folder
