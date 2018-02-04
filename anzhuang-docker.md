@@ -98,7 +98,7 @@ if want to create image from container, then use docker commit container_mingzi
 
 *     $ docker commit -a <auther> -m <remark> <containerID> <imageRepoName>
 *     $ docker images   #lists images
-*     $ docker run -i -t -e ROOT_PASSWORD=root img_name    #use -e to specify environment
+*     $ docker run -it -e ROOT_PASSWORD=root img_name    #use -e to specify environment
 *     $ docker run image_name:tag_name   #simple run
 *     $ sudo docker run -p 4000:80 example   #depends on what app is inside the docker image, here -p 4000:80 are the correct input arguments for the app
 *     $ sudo docker -f fd484f19954f   #remove a docker image by specifying the ID, this works better than 'rmi repository_name'
@@ -134,7 +134,7 @@ if want to create image from container, then use docker commit container_mingzi
 <Note: if proxy is used, the options '-d -P' should not be added. See below>:
 *      Create /home/hy/aggr in container, create /home/hy/container-data in host
 
-*      $ docker run -it -v /home/hy/container-data: /home/hy/aggr ubuntu_aggr /bin/bash  # this is used when proxy is required      #ubuntu_aggr is a previously committed ImageID, in the container associated with this image the dir "/home/hy/aggr" has been already created.
+*      $ docker run -it -v /home/hy/container-data:/home/hy/aggr ubuntu_aggr /bin/bash  # this is used when proxy is required      #ubuntu_aggr is a previously committed ImageID, in the container associated with this image the dir "/home/hy/aggr" has been already created.
 output
 *      $root@<new_container_ID>
 
