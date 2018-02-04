@@ -1,5 +1,9 @@
 
-#I.    zhuang VM
+#I.    zhuang virutalbox  
+download the packet from oracle, double click the package, ta hui zai software center da kai, click install.
+
+or: sudo dpkg -i YourDebPackage.deb
+
 Set up VM
 
 1.     Proxy config
