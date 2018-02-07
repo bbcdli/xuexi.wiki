@@ -16,14 +16,14 @@ if 'sudo -E pip install tensorflow' is entered, the most latest version will be 
 *     $sudo pip uninstall tensorflow
 
 2. keras
-*     $sudo -E pip install keras( if installed wrong version, type 'pip uninstall keras' to uninstall)
-*     $sudo -E pip install tflearn 
 *     $sudo -E apt-get install libhdf5-dev 
 *     $sudo -E apt-get install cython 
 *     $sudo apt-get install python-h5py
+*     $sudo -E pip install keras( if installed wrong version, type 'pip uninstall keras' to uninstall)
+*     $sudo -E pip install tflearn 
 
 2.1 install keras with specific version
-*     $sudo pip install keras == 1.2.2
+*     $sudo pip install keras==1.2.2
 
 3. pip
 how to upgrade pip
