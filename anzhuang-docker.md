@@ -184,3 +184,26 @@ Create an extra file requirement.txt, in which some packages can be listed for i
 
 *     # Run app.py when the container launches
 *     CMD["python", "train_ssh.py"]
+
+
+
+
+requirements example for install at loading
+
+#apt-get update && apt-get install -y pkg-config python-dev python-opencv libopencv-#dev libav-tools libjpeg-dev libpng-dev libtiff-dev libjasper-dev python-numpy
+
+# python-pycurl python-opencv
+
+keras==1.2.2
+
+tflearn
+
+imutils
+
+cython
+
+tensorflow
+
+numpy>=1.11
+
+Pillow>=2.0.0
