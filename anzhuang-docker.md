@@ -78,7 +78,10 @@ inside this conf file
 # basic docker commands
 
 #save and copy the saved file. (example is the name of an image in 'docker images' list result)
-*     $ docker save -o example > ../example.**tar**
+*     $ docker save -o ImageName > ./example.tar
+
+#on some remote pc cannot use option -o for output
+*     $ docker save ImageName > ./example.tar
 
 #now in another computer, in which docker is installed you can load the copy of the image file
 
