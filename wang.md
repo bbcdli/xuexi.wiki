@@ -117,9 +117,6 @@ https_proxy=https://<ip>:<port>/
 
 no_proxy=127.0.0.1,<ip>
 
-way to pass mima
-echo "1du%Kaye" | sudo docker exec modeldb python "/modeldb/client/python/samples/basic/BasicSyncAll.py"
-
 
 
 
