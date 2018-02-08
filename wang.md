@@ -86,3 +86,61 @@ type this command.   Expl:curl:a tool, -X  GET:web service http://127.0.0.1: IP 
 
 ~/Documents/training/datacenter $ curl --request GET '127.0.0.1:5001'
 
+#     zhu yi shi xiang
+1. mei ci yao shan dian jiu de config wenjian: After integration, run pyton __main__.py in root
+
+$ ls ~/.spajm/   #check the config file should be copied to there
+
+2. on remote pc start a service, at root of the project: $__main__.py –c config_dcenter.json
+
+on local pc run: $curl -X GET http://<ip_addr_of_the_remote_pc>:<port_available>/
+
+
+
+save docker on devbox, cannot use –o, instead directly: docker save <dockerimagename> <path to save.tar>
+
+sudo docker rm $(sudo docker ps -q -f status=exited)     #remove all stopped container)
+
+Not showing web browser, add the IP address of dev_box into .bashrc, then ‘source’ it
+
+$source ~/.bashrc
+
+hy@hy:~/Documents$ env | grep proxy        #should show follows
+
+http_proxy=http://<ip>:<port>/
+
+ftp_proxy=ftp://<ip>:<port>/
+
+socks_proxy=socks://<ip>:<port>/
+
+https_proxy=https://<ip>:<port>/
+
+no_proxy=127.0.0.1,<ip>
+
+way to pass mima
+echo "1du%Kaye" | sudo docker exec modeldb python "/modeldb/client/python/samples/basic/BasicSyncAll.py"
+
+
+
+requirements example for install at loading
+
+#apt-get update && apt-get install -y pkg-config python-dev python-opencv libopencv-#dev libav-tools libjpeg-dev libpng-dev libtiff-dev libjasper-dev python-numpy
+
+# python-pycurl python-opencv
+
+keras==1.2.2
+
+tflearn
+
+imutils
+
+cython
+
+tensorflow
+
+numpy>=1.11
+
+Pillow>=2.0.0
+
+
+
