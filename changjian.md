@@ -36,3 +36,7 @@ h5py is working after following command
 way to pass mima, dan bu an quan
 *     echo "mimastring" | sudo docker exec modeldb python "/model_db/client/python/samples/basic/BasicSyncAll.py"
 
+docker folder permission error
+sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
+
+sudo chmod g+rwx "/home/$USER/.docker" -R
