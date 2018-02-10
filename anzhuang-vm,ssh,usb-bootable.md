@@ -4,6 +4,8 @@ download the packet from oracle, double click the package, ta hui zai software c
 
 or: sudo dpkg -i YourDebPackage.deb
 
+install pycharm: $sudo apt-get install pycharm
+
 Set up VM
 
 1.     Proxy config
