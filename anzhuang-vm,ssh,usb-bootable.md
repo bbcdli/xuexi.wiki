@@ -4,7 +4,8 @@ download the packet from oracle, double click the package, ta hui zai software c
 
 or: sudo dpkg -i YourDebPackage.deb
 
-install pycharm: $sudo apt-get install pycharm
+install pycharm: download free community and extract with $tar xzvf <file.tar.gz>
+do not use apt-get install pycharm, it is professional version.
 
 Set up VM
 
