@@ -114,6 +114,7 @@ if want to create image from container, then use docker commit container_mingzi
 *     $ sudo docker rmi $(sudo docker images -a -q)   #remove all non associated images with twice sudo command
 *     $ docker rmi <image-ID> <image-tag>  #sometimes does not work
 *     $ docker rmi <REPOSITORY>    #remove the name if it has the same tag and ID with others
+*     $ docker rm $(docker ps -q -f status=exited)     #remove all exited containers
 
 #3333  https://www.civisanalytics.com/blog/using-docker-to-run-python/
 #3 go to inside container and install most common dev env, commit
