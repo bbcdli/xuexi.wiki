@@ -1,3 +1,7 @@
+add zhongwen
+add setting - language support , keyboard
+then $sudo apt-get install ibus-pinyin
+
 VM
 download package to win or ubuntu
 
