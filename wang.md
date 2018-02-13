@@ -1,3 +1,15 @@
+subprocess
+
+subprocess.Popen(list_of_cmd_in_string,stdout=subprocess.PIPE)
+
+e.g 
+list_of_cmd_in_string = ['python','app.py','arg1','arg2']
+
+p = subprocess.Popen(list_of_cmd_in_string,stdout=subprocess.PIPE
+
+#get output if all at once
+output,ret = p.communicate()
+
 
 sudo usermod -aG docker $USER    #type q to quit
 
