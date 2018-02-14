@@ -73,7 +73,7 @@ git push origin <full name of branch name>
 
  
 
-when ready to push, send push request or merge request if there is no ‘push request’ 
+when ready to push, send push request (via website) or merge request if there is no ‘push request’ 
 
 keep in mind: info need to get include: folder name and desc
 
@@ -143,7 +143,7 @@ git add -u    #???
 
 git commit -m "ICC-166 #comment I develeoped a very good service"
 
-git push origin implmement_simple_datazoo_service
+git push origin implmement_simple_service
 
  
 
