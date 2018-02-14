@@ -130,6 +130,36 @@ https_proxy=https://<ip>:<port>/
 no_proxy=127.0.0.1,<ip>
 
 
+#  git
+https://github.com/tzutalin/labelImg
+main steps
+git add .  #only add new and modified, not deleted (recommend,should use this)
+
+git add -A #completely replace folder
+
+git add -u    #???
+
+1- develop s service
+
+git commit -m "ICC-166 #comment I develeoped a very good service"
+
+git push origin implmement_simple_datazoo_service
+
+ 
+
+2- fix some bugs
+
+git commit -m "IC-1(code) #comments what added"
+
+git push origin implemement_simple_service
+
+when ready to push, send push request or merge request if there is no ‘push request’
+
+to team
+
+
+
+open git bash in windows
 
 
 
