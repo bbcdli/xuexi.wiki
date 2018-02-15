@@ -40,3 +40,9 @@ docker folder permission error
 sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
 
 sudo chmod g+rwx "/home/$USER/.docker" -R
+
+
+# copy and exclude some files
+rsync -av --exclude 'fl_*' user@server:/my/dir
+
+
