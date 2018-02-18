@@ -46,3 +46,13 @@ sudo chmod g+rwx "/home/$USER/.docker" -R
 rsync -av --exclude 'fl_*' user@server:/my/dir
 
 
+# linux kernel
+$uname -a for all information regarding the kernel version,
+
+$uname -r for the exact kernel version
+
+$lsb_release -afor all information related to the Ubuntu version,
+
+$lsb_release -r for the exact version
+
+$sudo fdisk -l for partition information with all details.
