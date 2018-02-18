@@ -1,3 +1,8 @@
+xxx in software center:
+vlc 
+
+ffmepg
+
 1. tensorflow
 *     $sudo apt-get install python-pip python-dev
 *     $sudo apt-get install python-sklearn
