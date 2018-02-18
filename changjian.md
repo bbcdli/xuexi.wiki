@@ -56,3 +56,12 @@ $lsb_release -afor all information related to the Ubuntu version,
 $lsb_release -r for the exact version
 
 $sudo fdisk -l for partition information with all details.
+
+
+# Open
+count unique
+
+=SUMPRODUCT((F2:F10<>"")/(COUNTIF(F2:F10,F2:F10)+(F2:F10="")))
+
+# py
+print 'precision:{:.2f}'.format(a[0][0]/(a[0][0] + a[1][1]))
