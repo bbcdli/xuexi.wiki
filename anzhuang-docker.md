@@ -99,7 +99,7 @@ edit container, exit
 
 if want to create image from container, then use docker commit container_mingzi
 
-*     $ docker commit -a <auther> -m <remark> <containerID> <imageRepoName>
+*     $ docker commit -a <auther> -m <remark> <containerID> <newImageRepoName>
 *     $ docker images   #lists images
 *     $ docker run -it -e ROOT_PASSWORD=root img_name    #use -e to specify environment
 *     $ docker run image_name:tag_name   #simple run
@@ -127,7 +127,7 @@ if want to create image from container, then use docker commit container_mingzi
 *      $root@<containerIDxxx>: pip install tensorflow
 *      $root@<containerIDxxx>: pip install Pillow
 *      $root@<containerIDxxx>: exit                           #exit container
-*      $ docker commit containerID ImageRepositoryName        #commit
+*      $ docker commit containerID newImageRepositoryName        #commit
 
 
 
