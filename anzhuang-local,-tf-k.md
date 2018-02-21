@@ -36,6 +36,12 @@ if 'sudo -E pip install tensorflow' is entered, the most latest version will be 
 *     $sudo pip install keras==1.2.2
 *     $sudo pip install tensorflow        #numpy included
 
+
+2.2 install keras for training c3d
+#keras
+*     $pip install keras
+*     $apt-get install libhdf5-dev -y
+*     $apt-get install python-h5py -y
 3. pip
 how to upgrade pip
 *     $pip install --upgrade pip       #(bu neng jia sudo)
