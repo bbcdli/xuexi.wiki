@@ -46,3 +46,5 @@ if 'sudo -E pip install tensorflow' is entered, the most latest version will be 
 how to upgrade pip
 *     $pip install --upgrade pip       #(bu neng jia sudo)
 
+4.pandas
+*    $sudo pip install pandas
