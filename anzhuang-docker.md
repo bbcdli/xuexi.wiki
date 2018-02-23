@@ -1,3 +1,5 @@
+sudo gpasswd –a $USER docker   #restart to use docker without sudo
+
 ## # I.docker: zhuang zai VM-ubuntu 16.04 for no proxy or with proxy
 1.     sudo apt-get remove docker docker-engine docker.io    #remove old
 2.     $ sudo apt-get update
