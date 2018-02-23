@@ -56,8 +56,6 @@ hy:~/.local/install$git clone https://github.com/BVLC/caffe.git
 
 if not install pip, type sudo apt-get install python-pip
 
-copy "for req in $(cat requirements.txt); do pip install $req; done" 
-
 {{{hy:~/.local/install/caffe$cd python}}}
 
 {{{hy:~/.local/install/caffe/python$ for req in $(cat requirements.txt); do pip install $req; done}}}
@@ -146,11 +144,6 @@ if pydot was installed under other dir, it must be uninstalled now
 {{{hy:~/.local/install/caffe$make pytest}}}  #do it now after adding dot,graphviz (dot is not installed, the message said it is referred by another source)
 
 now check caffe
-{{{hy:~/.local/install/caffe$python}}}
-
-{{{>>>import caffe}}}
-
-{{{>>>exit()}}}
 
 {{{hy:~/.local/install/caffe$cd python}}}
 
@@ -171,15 +164,15 @@ now we want to be able to import caffe from python from other dir
 
 {{{hy:~$echo $PYTHONPATH}}}          #it displays nothing, means not set correctly
 
-1.one way you can set PYTHONPATH
-
+1.one way permanent, you can set PYTHONPATH
+hy:~$export PYTHONPATH='/home/hy/.local/install/caffe/python' make python path for caffe available everywhere
 hy:~$PYTHONPATH=/home/hy/.local/install/caffe/python
 
 {{{hy:~$python}}}
 
 {{{>>>import caffe}}}    #it works now
 
-2.another way you can add the dir to system environment
+2.another way: only inside a python session, you can add the dir to system environment
 ({{{hy:~$export PYTHONPATH=      }}}         #to remove setting if you want to use second way)
 
 {{{hy:~$python}}}
