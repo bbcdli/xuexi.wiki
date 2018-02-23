@@ -1,3 +1,22 @@
+#without caffe, only run tf part and the rest for running keras
+sudo apt-get install python-dev -y
+sudo apt-get install python-pip -y
+sudo apt-get install python-opencv -y
+sudo apt-get install libhdf5-dev -y
+sudo apt-get install python-h5py -y
+sudo apt-get install ffmpeg -y
+pip install tensorflow
+pip install Pillow
+pip install keras
+pip install matplotlib
+pip install moviepy  #for cmd using videoclip 
+
+#must install caffe
+#pip install pydot  #mthen it can be installed and found
+#pip install graphviz #caffe includes it
+
+
+#
 file system error, create symbolic link
 
 If you have already created the symlink from /usr/bin/
@@ -316,3 +335,4 @@ INCLUDE_DIRS:= $(PYTHON_INCLUDE) / usr / local / include / usr / include / hdf5 
 LIBRARY_DIRS:= $(PYTHON_LIB) / usr / local / lib / usr / lib / usr / lib / x86_64 - linux - gnu / hdf5 / serial
 
 ####
+
