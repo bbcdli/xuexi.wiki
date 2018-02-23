@@ -10,54 +10,56 @@ do not use apt-get install pycharm, it is professional version.
 Set up VM
 
 1.     Proxy config
-Browser – manual proxy config
+Browser - preference - advanced - network – manual proxy config
 
 HTTP proxy: 101.15.60.1, Port:9400 use this proxy for all protocols
 
-Localhost, 127.0.0.1
+Localhost, 127.0.0.1 
 
-#Follsowing item 2 is not used in the installation u3
+(when debuging a wang app, adding the test ip into the list of no-proxy solved the problem)
+
+#Following item 2 is not used in the installation u3
 2.     in root directory 'cd ~'  add proxy config to .bashrc file,  gedit .bashrc (look up again where exactly)
 inside .bashrc file
 *      #Export proxy configuration for proxy
 *      export http_proxy=http://101.15.60.1:9200
 *      export https_proxy=https://101.15.60.1:9200
 
-3.     creating a new file 'apt.conf' and add lines to it to enable installing from internet: 
+3.     creating a new file 'apt.conf' and add lines to it to enable installing from internet, it also allows to open a page in browser: 
 $ sudo gedit /etc/apt/apt.conf
 inside apt.conf file
 *      Acquire::http::Proxy "http://101.15.60.1:9400";
 *      Acquire::https::Proxy "https://101.15.60.1:9400";
 
 4.     apt-get update
-5.     in VM set bidirectional    (ke yi kai zhe VM)
+5.     in VM set bidirectional drag+drop  (ke yi kai zhe VM)
 6.     install
 *      $ sudo apt-get install virtualbox-guest-dkms
 *      $ sudo apt-get install virtualbox-guest-utils
 
-7.     create shared folder in VM menu(gong xiang wen jian jia)
+
+7.     create shared folder in VM menu(gong xiang wen jian jia, ke yi kai zhe VM)
 Path: D:\local_proj_share
 
 Folder-Name: ABC, xuan shang ‘auto connect’, ‘permenent erzeugen’
 
-The folder /media/sf_ABC is now created   # 'sf_' will be added automatically as prefix
+The folder /media/sf_ABC will be created, it still does not show   # 'sf_' will be added automatically as prefix
 
 Inside VM cmd: 
-*      $ sudo usermod –aG vboxsf your_VM_username  # !! Finally restart!!
+*      $ sudo usermod –aG vboxsf your_VM_username  # 
 
-# following is anther way, but not used very often now
-Guest Additions
+in VM top menu bar ‘device’-‘guest-extension’-run-accept!! 
+Finally restart!!
 
-1.     Power on virtual machine
-2.     Click "Devices" on the VirtualBox menu at the top of the screen
-3.     Click "Install Guest Additions CD Image..."
-4.     Follow the on-screen prompts as needed, enter your password, etc.
-5.     Restart the virtual machine
+*     to enable internet behind proxy, need cntlm tool
+sudo apt-get install cntlm
+sudo cntlm ad01 win_usr_name_or_host_sys_usr_name -H    #generate pw for network2
+sudo nano cntlm.conf
+change default password to newly generated pw for network2
+change default proxy to actual proxy
 
-Enable features
-
-1.     Machine -> Settings -> General -> Advanced -> enable Shared Clipboard and/or Drag'n'Drop.
-2.     Make sure View -> Auto-resize Guest Display is checked.
+optional features
+*.     Make sure View -> Auto-resize Guest Display is checked.
 
 Show menu: right ^ + C, hide menu
 Guest Additions
