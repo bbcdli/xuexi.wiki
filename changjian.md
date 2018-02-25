@@ -13,6 +13,9 @@ $sed ‘/set checkpoint/q’ <file>    #print until pattern ‘set checkpoint’
 
 sudo lshw -C network | grep 'logical name'   #show hardware for network and filter showing 'logical name'
 
+#change power save on ubuntu for wifi, set to 2 to enable wifi without reboot
+sudo sed -i 's/wifi.powersave = 3/wifi.powersave = 2/' /etc/NetworkManager/conf.d/default-wifi-powersave-on.conf
+
 when var.. is locked first check if using pip or apt-get install which is the right one, apt-get update, if not work, do following 
 *     $sudo rm /var/lib/apt/lists/lock
 *     $sudo rm /var/cache/apt/archives/lock
