@@ -1,3 +1,4 @@
+
 http://blog.csdn.net/u010214003/article/details/41963187
 
 清楚掌握open、close、read、write、fopen、fgets、fclose、fwrite、fprintf等函数；知道open和fopen的区别；对于strcpy、strstr、strcmp、strncmp、strcasecmp、strcat、memset、memcpy
@@ -10,10 +11,13 @@ $sed ‘/set checkpoint/q’ <file>    #print until pattern ‘set checkpoint’
 
 
 
+sudo lshw -C network | grep 'logical name'   #show hardware for network and filter showing 'logical name'
 
 when var.. is locked first check if using pip or apt-get install which is the right one, apt-get update, if not work, do following 
 *     $sudo rm /var/lib/apt/lists/lock
 *     $sudo rm /var/cache/apt/archives/lock
+
+*     $sudo rm /var/lib/dpkg/lock
 
 
 
@@ -26,8 +30,6 @@ B.crop seeds into parts, find similar parts, create patches of similar parts for
 A problem with port 8888 occurs, changed it to 8877 for localhost in ubuntu proxy setup.
 
 
-
-*     $sudo rm /var/lib/dpkg/lock
 
 
 h5py is working after following command
