@@ -16,6 +16,8 @@ sudo lshw -C network | grep 'logical name'   #show hardware for network and filt
 #change power save on ubuntu for wifi, set to 2 to enable wifi without reboot
 sudo sed -i 's/wifi.powersave = 3/wifi.powersave = 2/' /etc/NetworkManager/conf.d/default-wifi-powersave-on.conf
 
+pip is unsafe with sudo, if permission denied, then use pip install something --user   #add --user in the end
+
 when var.. is locked first check if using pip or apt-get install which is the right one, apt-get update, if not work, do following 
 *     $sudo rm /var/lib/apt/lists/lock
 *     $sudo rm /var/cache/apt/archives/lock
