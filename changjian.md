@@ -18,6 +18,10 @@ sudo sed -i 's/wifi.powersave = 3/wifi.powersave = 2/' /etc/NetworkManager/conf.
 
 pip is unsafe with sudo, if permission denied, then use pip install something --user   #add --user in the end
 
+
+tar -xzvf archive.tar.gz   #extract
+tar -czvf archive.tar.gz /home/ubuntu --exclude=*.mp4    #compress, exclude some files
+
 when var.. is locked first check if using pip or apt-get install which is the right one, apt-get update, if not work, do following 
 *     $sudo rm /var/lib/apt/lists/lock
 *     $sudo rm /var/cache/apt/archives/lock
