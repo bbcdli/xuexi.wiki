@@ -8,6 +8,7 @@ ffmepg
 *     $sudo apt-get install python-sklearn
 *     $pip install opencv-python
 *     $sudo pip install tensorflow   #must check which is desired:cpu or if gpu, then install tensorflow_gpu
+*     $pip install tensorboard
 *     $sudo -E pip install imutils
 *     $sudo -E pip install --upgrade scipy
 
